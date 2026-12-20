@@ -5,7 +5,7 @@
   document.documentElement.dataset.mangaAtlasSeo='ready';
 
   const esc=v=>String(v??'').replace(/[&<>\"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[m]));
-  const base='https://mangarawsjap.github.io';
+  const base='https://newworldcomic.github.io';
   const upsert=(selector,attrs)=>{
     let el=document.head.querySelector(selector);
     if(!el){el=document.createElement('meta');document.head.appendChild(el)}
@@ -50,42 +50,42 @@
           headline:'ワンピース raw 第1202話 英語版 (ENG)',
           desc:'ワンピース raw 第1202話の英語版（ENG）を掲載。日本からアクセスしやすいJPMangaatlasで最新話をチェック。',
           date:'2026-12-13',
-          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/one-piece/chapter-one-piece-raw-1202-eng/.upload-1797183198796/0001-_877_2026_6_1_30_.jpg'
+          image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/one-piece/chapter-one-piece-raw-1202-eng/.upload-1797183198796/0001-_877_2026_6_1_30_.jpg'
         },
         'ultimate-exorcist-kiyoshi-raw-120':{
           title:'Ultimate Exorist Kiyoshi Raw Chapter 120 | JAP | JPMangaatlas',
           headline:'Ultimate Exorist Kiyoshi Raw Chapter 120 | JAP',
           desc:'Read Ultimate Exorist Kiyoshi raw Chapter 120 in Japanese on JPMangaatlas.',
           date:'2026-12-13',
-          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/ultimate-exorcist-kiyoshi/chapter-ultimate-exorcist-kiyoshi-raw-120/.upload-1797151051470/0001-_877_2026_6_1_38_.jpg'
+          image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/ultimate-exorcist-kiyoshi/chapter-ultimate-exorcist-kiyoshi-raw-120/.upload-1797151051470/0001-_877_2026_6_1_38_.jpg'
         },
         'Kagurabacjp-raw-143':{
           title:'Kagurabachi Raw Chapter 143 | JAP | JPMangaatlas',
           headline:'Kagurabachi Raw Chapter 143 | JAP',
           desc:'Read Kagurabachi raw Chapter 143 in Japanese on JPMangaatlas.',
           date:'2026-12-13',
-          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/Kagurabacjp/chapter-Kagurabacjp-raw-143/.upload-1797148929665/0001-_877_2026_6_1_34_.jpg'
+          image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/Kagurabacjp/chapter-Kagurabacjp-raw-143/.upload-1797148929665/0001-_877_2026_6_1_34_.jpg'
         },
         'blue-lock-raw-372':{
           title:'Blue Lock Raw Chapter 372 | JAP | JPMangaatlas',
           headline:'Blue Lock Raw Chapter 372 | JAP',
           desc:'Read Blue Lock raw Chapter 372 in Japanese on JPMangaatlas.',
           date:'2026-12-13',
-          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/blue-lock/chapter-blue-lock-raw-372/.upload-1797148266705/0001-_877_2026_6_1_33_.jpg'
+          image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/blue-lock/chapter-blue-lock-raw-372/.upload-1797148266705/0001-_877_2026_6_1_33_.jpg'
         },
         'kingdom-raw-eng-898':{
           title:'Kingdom Raw Chapter 898 | ENG | JPMangaatlas',
           headline:'Kingdom Raw Chapter 898 | ENG',
           desc:'Read Kingdom raw Chapter 898 in English on JPMangaatlas.',
           date:'2026-12-13',
-          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/kingdom/chapter-kingdom-raw-eng-898/.upload-1797149558831/0001-_877_2026_6_1_32_.jpg'
+          image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/kingdom/chapter-kingdom-raw-eng-898/.upload-1797149558831/0001-_877_2026_6_1_32_.jpg'
         },
         'kingdom-raw-898':{
           title:'Kingdom Raw Chapter 898 | JAP | JPMangaatlas',
           headline:'Kingdom Raw Chapter 898 | JAP',
           desc:'Read Kingdom raw Chapter 898 in Japanese on JPMangaatlas.',
           date:'2026-12-13',
-          image:'https://raw.githubusercontent.com/MangarawsJap/MangarawsJap.github.io/main/chapter-images/kingdom/chapter-kingdom-raw-898/.upload-1797149256412/0001-_877_2026_6_1_32_.jpg'
+          image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/kingdom/chapter-kingdom-raw-898/.upload-1797149256412/0001-_877_2026_6_1_32_.jpg'
         },
         'blue-lock-raw-371':{
           title:'Blue Lock Raw Chapter 371 | JAP | JPMangaatlas',
