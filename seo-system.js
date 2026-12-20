@@ -1,4 +1,4 @@
-/* JPMangaatlas SEO System — isolated metadata/canonical/structured-data layer. */
+/* NewWorldComic SEO System — isolated metadata/canonical/structured-data layer. */
 (async()=>{
   if(location.pathname.startsWith('/admin')) return;
   if(document.documentElement.dataset.mangaAtlasSeo==='ready') return;
@@ -46,57 +46,57 @@
       const number=c.number!=null?String(c.number):'';
       const special={
         'one-piece-raw-1202-eng':{
-          title:'ワンピース raw 第1202話 | 英語版 (ENG) | JPMangaatlas',
+          title:'ワンピース raw 第1202話 | 英語版 (ENG) | NewWorldComic',
           headline:'ワンピース raw 第1202話 英語版 (ENG)',
-          desc:'ワンピース raw 第1202話の英語版（ENG）を掲載。日本からアクセスしやすいJPMangaatlasで最新話をチェック。',
+          desc:'ワンピース raw 第1202話の英語版（ENG）を掲載。日本からアクセスしやすいNewWorldComicで最新話をチェック。',
           date:'2026-12-13',
           image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/one-piece/chapter-one-piece-raw-1202-eng/.upload-1797183198796/0001-_877_2026_6_1_30_.jpg'
         },
         'ultimate-exorcist-kiyoshi-raw-120':{
-          title:'Ultimate Exorist Kiyoshi Raw Chapter 120 | JAP | JPMangaatlas',
+          title:'Ultimate Exorist Kiyoshi Raw Chapter 120 | JAP | NewWorldComic',
           headline:'Ultimate Exorist Kiyoshi Raw Chapter 120 | JAP',
-          desc:'Read Ultimate Exorist Kiyoshi raw Chapter 120 in Japanese on JPMangaatlas.',
+          desc:'Read Ultimate Exorist Kiyoshi raw Chapter 120 in Japanese on NewWorldComic.',
           date:'2026-12-13',
           image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/ultimate-exorcist-kiyoshi/chapter-ultimate-exorcist-kiyoshi-raw-120/.upload-1797151051470/0001-_877_2026_6_1_38_.jpg'
         },
         'Kagurabacjp-raw-143':{
-          title:'Kagurabachi Raw Chapter 143 | JAP | JPMangaatlas',
+          title:'Kagurabachi Raw Chapter 143 | JAP | NewWorldComic',
           headline:'Kagurabachi Raw Chapter 143 | JAP',
-          desc:'Read Kagurabachi raw Chapter 143 in Japanese on JPMangaatlas.',
+          desc:'Read Kagurabachi raw Chapter 143 in Japanese on NewWorldComic.',
           date:'2026-12-13',
           image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/Kagurabacjp/chapter-Kagurabacjp-raw-143/.upload-1797148929665/0001-_877_2026_6_1_34_.jpg'
         },
         'blue-lock-raw-372':{
-          title:'Blue Lock Raw Chapter 372 | JAP | JPMangaatlas',
+          title:'Blue Lock Raw Chapter 372 | JAP | NewWorldComic',
           headline:'Blue Lock Raw Chapter 372 | JAP',
-          desc:'Read Blue Lock raw Chapter 372 in Japanese on JPMangaatlas.',
+          desc:'Read Blue Lock raw Chapter 372 in Japanese on NewWorldComic.',
           date:'2026-12-13',
           image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/blue-lock/chapter-blue-lock-raw-372/.upload-1797148266705/0001-_877_2026_6_1_33_.jpg'
         },
         'kingdom-raw-eng-898':{
-          title:'Kingdom Raw Chapter 898 | ENG | JPMangaatlas',
+          title:'Kingdom Raw Chapter 898 | ENG | NewWorldComic',
           headline:'Kingdom Raw Chapter 898 | ENG',
-          desc:'Read Kingdom raw Chapter 898 in English on JPMangaatlas.',
+          desc:'Read Kingdom raw Chapter 898 in English on NewWorldComic.',
           date:'2026-12-13',
           image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/kingdom/chapter-kingdom-raw-eng-898/.upload-1797149558831/0001-_877_2026_6_1_32_.jpg'
         },
         'kingdom-raw-898':{
-          title:'Kingdom Raw Chapter 898 | JAP | JPMangaatlas',
+          title:'Kingdom Raw Chapter 898 | JAP | NewWorldComic',
           headline:'Kingdom Raw Chapter 898 | JAP',
-          desc:'Read Kingdom raw Chapter 898 in Japanese on JPMangaatlas.',
+          desc:'Read Kingdom raw Chapter 898 in Japanese on NewWorldComic.',
           date:'2026-12-13',
           image:'https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/kingdom/chapter-kingdom-raw-898/.upload-1797149256412/0001-_877_2026_6_1_32_.jpg'
         },
         'blue-lock-raw-371':{
-          title:'Blue Lock Raw Chapter 371 | JAP | JPMangaatlas',
+          title:'Blue Lock Raw Chapter 371 | JAP | NewWorldComic',
           headline:'Blue Lock Raw Chapter 371 | JAP',
-          desc:'Read Blue Lock raw Chapter 371 in Japanese on JPMangaatlas. View all 19 chapter pages on JPMangaatlas.',
+          desc:'Read Blue Lock raw Chapter 371 in Japanese on NewWorldComic. View all 19 chapter pages on NewWorldComic.',
           date:'2026-12-07',
           image:'https://raw.githubusercontent.com/mangraweng/mangraweng.github.io/main/chapter-images/blue-lock/chapter-blue-lock-raw-371/.upload-1796645217318/0001-0.png'
         }
       }[slug];
-      const seoTitle=(special?.title||(title+' | JPMangaatlas')).slice(0,70);
-      const desc=special?.desc||((number?series+' chapter '+number+' raw release. ':'')+'Read '+title+' on JPMangaatlas.');
+      const seoTitle=(special?.title||(title+' | NewWorldComic')).slice(0,70);
+      const desc=special?.desc||((number?series+' chapter '+number+' raw release. ':'')+'Read '+title+' on NewWorldComic.');
       const url=base+'/chapter.html?slug='+encodeURIComponent(slug);
       const pages=Array.isArray(c.pages)?c.pages:[];
       const image=special?.image||(pages.length?String(pages[0]):'');
@@ -118,7 +118,7 @@
         description:desc.slice(0,200),
         url:url,
         mainEntityOfPage:{'@type':'WebPage','@id':url},
-        isPartOf:{'@type':'WebSite',name:'JPMangaatlas',url:base+'/'},
+        isPartOf:{'@type':'WebSite',name:'NewWorldComic',url:base+'/'},
         about:{'@type':'Thing',name:series},
         keywords:[series,'manga raw','manga chapter','chapter '+number].filter(Boolean).join(', '),
         image:image||undefined,
@@ -130,16 +130,16 @@
     }
 
     if(path==='/'){
-      document.title='JPMangaatlas — Latest Manga Chapters & Raw Releases';
-      upsert('meta[name="description"]',{name:'description',content:'JPMangaatlas — discover the latest manga chapters, raw releases and new chapter updates.'});
+      document.title='NewWorldComic — Latest Manga Chapters & Raw Releases';
+      upsert('meta[name="description"]',{name:'description',content:'NewWorldComic — discover the latest manga chapters, raw releases and new chapter updates.'});
       canonical(base+'/');
-      jsonLd({'@context':'https://schema.org','@type':'WebSite',name:'JPMangaatlas',url:base+'/',description:'Latest manga chapters and raw releases on JPMangaatlas.'});
+      jsonLd({'@context':'https://schema.org','@type':'WebSite',name:'NewWorldComic',url:base+'/',description:'Latest manga chapters and raw releases on NewWorldComic.'});
       return;
     }
 
     if(path==='/latest-chapters.html'){
       canonical(base+'/latest-chapters.html');
-      jsonLd({'@context':'https://schema.org','@type':'CollectionPage',name:'Latest Manga Chapters & Raw Releases | JPMangaatlas',url:base+'/latest-chapters.html',isPartOf:{'@type':'WebSite',name:'JPMangaatlas',url:base+'/'}});
+      jsonLd({'@context':'https://schema.org','@type':'CollectionPage',name:'Latest Manga Chapters & Raw Releases | NewWorldComic',url:base+'/latest-chapters.html',isPartOf:{'@type':'WebSite',name:'NewWorldComic',url:base+'/'}});
     }
-  }catch(e){console.warn('JPMangaatlas SEO System unavailable',e)}
+  }catch(e){console.warn('NewWorldComic SEO System unavailable',e)}
 })();
