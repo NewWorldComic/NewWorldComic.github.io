@@ -4,7 +4,7 @@
     {
       "id": "ad-1",
       "name": "Ad Section 1",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/c25060dabfad94176916451644dc408a\"></script>",
       "placement": "start",
       "between": "2",
@@ -13,7 +13,7 @@
     {
       "id": "ad-2",
       "name": "Ad Section 2",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/c25060dabfad94176916451644dc408a\"></script>",
       "placement": "between",
       "between": "2",
@@ -994,7 +994,7 @@
     {
       "id": "social-111",
       "name": "Social Bar Section 111",
-      "enabled": true,
+      "enabled": false,
       "code": "<script src=\"https://5gvci.com/act/files/tag.min.js?z=12499886\" data-cfasync=\"false\" async></script>\n<script>(function(s){s.dataset.zone='12499897',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>\n<script>(function(s){s.dataset.zone='12499897',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "between": "111",
@@ -1003,7 +1003,7 @@
     {
       "id": "ad-112",
       "name": "New Ad Section 112 — UEUEE Zone 12471906",
-      "enabled": true,
+      "enabled": false,
       "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>\n<script>(function(s){s.dataset.zone='12499884',s.src='https://dd133.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "afterImage": "2",
@@ -1012,7 +1012,7 @@
     {
       "id": "ad-113",
       "name": "New Ad Section 113 — UEUEE Zone 12471906",
-      "enabled": true,
+      "enabled": false,
       "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>\n<script>(function(s){s.dataset.zone='12499884',s.src='https://dd133.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "afterImage": "4",
@@ -1021,7 +1021,7 @@
     {
       "id": "ad-114",
       "name": "New Ad Section 114 — UEUEE Zone 12471906",
-      "enabled": true,
+      "enabled": false,
       "code": "<script>(function(s){s.dataset.zone='12471906',s.src='https://ueuee.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>\n<script>(function(s){s.dataset.zone='12499884',s.src='https://dd133.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>",
       "placement": "between",
       "afterImage": "6",
@@ -1029,7 +1029,7 @@
     }
   ],
   "popunder": {
-    "enabled": true,
+    "enabled": false,
     "delaySeconds": 5,
     "frequencyDenominator": 3,
     "code": "<script data-cfasync=\"false\" src=\"https://abscloud.org/1/e5b83b6e5359404eb775c283ce21306b\"></script>\n<script src=\"https://quge5.com/88/tag.min.js\" data-zone=\"324469\" async data-cfasync=\"false\"></script>\n<script src=\"https://quge5.com/88/tag.min.js\" data-zone=\"324469\" async data-cfasync=\"false\"></script>"
