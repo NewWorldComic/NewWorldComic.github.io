@@ -40,8 +40,8 @@
     {
       "id": "ad-5",
       "name": "Ad Section 5",
-      "enabled": false,
-      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/6f07c054572f99fe9099cadeaab9521a\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/1f8c68782f3828302f4719d69dfda015\"></script>\n<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/bcb5f99b1e842be6a87ccb0e241fea3f\"></script>\n<div id=\"container-bcb5f99b1e842be6a87ccb0e241fea3f\"></div>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/2dc973688f35a3c68146e3dfe0fd56ad\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/848350bfb6ad8d7f9363197c44da53b2\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/628de063739e8a54eff58827f928bd43\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/980e447b09d25b0ff1d8fc32723eca14\"></script>",
       "placement": "between",
       "between": "8",
       "afterImage": "8"
@@ -49,8 +49,8 @@
     {
       "id": "ad-6",
       "name": "Ad Section 6",
-      "enabled": false,
-      "code": "<script>\n  atOptions = {\n    'key' : 'c4c3bed0d98bc48aefc633b51f0f7d80',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n</script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/22/c4c3bed0d98bc48aefc633b51f0f7d80\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/9c16cf2d064fa922111dc8d06126f2d3\"></script>\n",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/848350bfb6ad8d7f9363197c44da53b2\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/628de063739e8a54eff58827f928bd43\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/980e447b09d25b0ff1d8fc32723eca14\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/2dc973688f35a3c68146e3dfe0fd56ad\"></script>",
       "placement": "between",
       "between": "10",
       "afterImage": "10"
@@ -58,8 +58,8 @@
     {
       "id": "ad-7",
       "name": "Ad Section 7",
-      "enabled": false,
-      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/9c16cf2d064fa922111dc8d06126f2d3\"></script>\n<script>\n  atOptions = {\n    'key' : 'c4c3bed0d98bc48aefc633b51f0f7d80',\n    'format' : 'iframe',\n    'height' : 250,\n    'width' : 300,\n    'params' : {}\n  };\n</script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/22/c4c3bed0d98bc48aefc633b51f0f7d80\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/ec8953f63434a1f025c210bbcc56fa9b\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/848350bfb6ad8d7f9363197c44da53b2\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/2dc973688f35a3c68146e3dfe0fd56ad\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/980e447b09d25b0ff1d8fc32723eca14\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/628de063739e8a54eff58827f928bd43\"></script>",
       "placement": "between",
       "between": "12",
       "afterImage": "12"
@@ -67,8 +67,8 @@
     {
       "id": "ad-8",
       "name": "Ad Section 8",
-      "enabled": false,
-      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/ec8953f63434a1f025c210bbcc56fa9b\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/6c86409a7ac3c7d0a1490bcf396e5f79\"></script>",
+      "enabled": true,
+      "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/628de063739e8a54eff58827f928bd43\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/980e447b09d25b0ff1d8fc32723eca14\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/2dc973688f35a3c68146e3dfe0fd56ad\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/848350bfb6ad8d7f9363197c44da53b2\"></script>",
       "placement": "between",
       "between": "14",
       "afterImage": "14"
