@@ -31,7 +31,7 @@
     {
       "id": "ad-4",
       "name": "Ad Section 4",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/2586272f6158b70179bce12db54fbd86\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/43979b0b03cc4c0d7003b5f5bb339b9c\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/cbbff3faddd875076d59cec7ed631886\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/c25060dabfad94176916451644dc408a\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/697c7b83a66fee57cd05642c9706703e\"></script>",
       "placement": "between",
       "between": "6",
@@ -40,7 +40,7 @@
     {
       "id": "ad-5",
       "name": "Ad Section 5",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/12f99f81e8f01ebdfbf6020b24128b7d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/60f91c38a1c93e48314f524435665f9a\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/4f7c4ac88d21e71a543ef66999757296\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/697c7b83a66fee57cd05642c9706703e\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/c40103fb5145336f7fe8509c25e1d398\"></script>",
       "placement": "between",
       "between": "8",
@@ -49,7 +49,7 @@
     {
       "id": "ad-6",
       "name": "Ad Section 6",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/697c7b83a66fee57cd05642c9706703e\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/60f91c38a1c93e48314f524435665f9a\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/12f99f81e8f01ebdfbf6020b24128b7d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/4f7c4ac88d21e71a543ef66999757296\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/c40103fb5145336f7fe8509c25e1d398\"></script>",
       "placement": "between",
       "between": "10",
@@ -58,7 +58,7 @@
     {
       "id": "ad-7",
       "name": "Ad Section 7",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/697c7b83a66fee57cd05642c9706703e\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/60f91c38a1c93e48314f524435665f9a\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/4f7c4ac88d21e71a543ef66999757296\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/12f99f81e8f01ebdfbf6020b24128b7d\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/c40103fb5145336f7fe8509c25e1d398\"></script>",
       "placement": "between",
       "between": "12",
@@ -472,7 +472,7 @@
     {
       "id": "social-53",
       "name": "Social Bar Section 53",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/670a8c5fced238bc109af901b8dfe6ec\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/367981a4a61d8171a71b062171d97800\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/96585b9405f02ca57f50940f45dc8204\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/d16acc82f969bb73189c3c5e3aaa5007\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/aa60b787124fa7bdcead8bd7f0a1acf9\"></script>",
       "placement": "between",
       "between": "53",
@@ -481,7 +481,7 @@
     {
       "id": "social-54",
       "name": "Social Bar Section 54",
-      "enabled": true,
+      "enabled": false,
       "code": "<script data-cfasync=\"false\" src=\"https://bauval.org/14/96585b9405f02ca57f50940f45dc8204\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/670a8c5fced238bc109af901b8dfe6ec\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/367981a4a61d8171a71b062171d97800\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/d16acc82f969bb73189c3c5e3aaa5007\"></script>\n<script data-cfasync=\"false\" src=\"https://bauval.org/14/aa60b787124fa7bdcead8bd7f0a1acf9\"></script>",
       "placement": "between",
       "between": "54",
