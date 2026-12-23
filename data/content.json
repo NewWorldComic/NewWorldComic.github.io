@@ -71,6 +71,28 @@
       "slug": "ultimate-exorcist-kiyoshi",
       "created_at": "2026-12-13T08:17:36.972Z",
       "updated_at": "2026-12-13T08:43:21.589Z"
+    },
+    {
+      "id": "red-blue",
+      "title": "Red Blue",
+      "slug": "red-blue",
+      "native_title": "レッドブルー",
+      "country": "JP",
+      "language": "ja",
+      "cover": "https://placehold.co/300x400",
+      "created_at": "2026-12-23T04:43:48.307Z",
+      "updated_at": "2026-12-23T04:43:48.307Z"
+    },
+    {
+      "id": "wind-breaker",
+      "title": "Wind Breaker",
+      "slug": "wind-breaker",
+      "native_title": "ウィンドブレイカ",
+      "country": "JP",
+      "language": "ja",
+      "cover": "https://placehold.co/300x400",
+      "created_at": "2026-12-23T04:43:48.307Z",
+      "updated_at": "2026-12-23T04:43:48.307Z"
     }
   ],
   "chapters": []
