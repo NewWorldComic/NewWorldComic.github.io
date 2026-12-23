@@ -1422,6 +1422,28 @@
       ],
       "createdAt": "2026-12-13T17:32:19.360Z",
       "updatedAt": "2026-12-20T17:38:58.421Z"
+    },
+    {
+      "id": "manual-red-blue-219",
+      "mangaId": "red-blue",
+      "number": 219,
+      "title": "レッドブルー Raw ( Red Blue Raw ) 第219話",
+      "slug": "red-blue-raw-219",
+      "country": "JP",
+      "pages": [],
+      "createdAt": "2026-12-23T04:43:48.307Z",
+      "updatedAt": "2026-12-23T04:43:48.307Z"
+    },
+    {
+      "id": "manual-wind-breaker-240",
+      "mangaId": "wind-breaker",
+      "number": 240,
+      "title": "ウィンドブレイカ raw ( Wind Breaker raw ) 第240話",
+      "slug": "wind-breaker-raw-240",
+      "country": "JP",
+      "pages": [],
+      "createdAt": "2026-12-23T04:43:48.307Z",
+      "updatedAt": "2026-12-23T04:43:48.307Z"
     }
   ]
 }
