@@ -45,6 +45,8 @@
       const series=String(c.mangaTitle||c.manga||c.series||c.mangaId||'Manga').trim();
       const number=c.number!=null?String(c.number):'';
       const special={
+        "red-blue-raw-219":{"title":"レッドブルー raw 第219話 (Red Blue) | NewWorldComic","headline":"レッドブルー raw 第219話 (Red Blue)","desc":"レッドブルー（Red Blue）raw 第219話の日本語版を全18ページ掲載。NewWorldComicで第219話をチェック。","date":"2026-12-23","image":"https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/red-blue/chapter-red-blue-raw-219/.upload-1798001175803/0001-12-02-39-33437877584741755.webp"},
+        "wind-breaker-raw-240":{"title":"ウィンドブレイカ raw 第240話 (Wind Breaker) | NewWorldComic","headline":"ウィンドブレイカ raw 第240話 (Wind Breaker)","desc":"ウィンドブレイカ（Wind Breaker）raw 第240話の日本語版を全24ページ掲載。NewWorldComicで第240話をチェック。","date":"2026-12-23","image":"https://raw.githubusercontent.com/NewWorldComic/NewWorldComic.github.io/main/chapter-images/wind-breaker/chapter-wind-breaker-raw-240/.upload-1798001455605/0001-1.png"},
         'one-piece-raw-1202-eng':{
           title:'ワンピース raw 第1202話 | 英語版 (ENG) | NewWorldComic',
           headline:'ワンピース raw 第1202話 英語版 (ENG)',
