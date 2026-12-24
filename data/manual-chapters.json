@@ -1490,6 +1490,17 @@
       ],
       "createdAt": "2026-12-23T04:43:48.307Z",
       "updatedAt": "2026-12-23T04:55:39.675Z"
+    },
+    {
+      "id": "manual-1798134591934",
+      "mangaId": "one-piece",
+      "number": 1203,
+      "title": "ワンピース raw ( One Piece raw ) 第1203話 | JAP",
+      "slug": "one-piece-raw-1203",
+      "country": "JP",
+      "pages": [],
+      "createdAt": "2026-12-24T17:49:49.732Z",
+      "updatedAt": "2026-12-24T17:49:49.732Z"
     }
   ]
 }
