@@ -1,0 +1,55 @@
+name: Refresh sitemap
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/content.json'
+      - 'data/manual-chapters.json'
+      - 'chapter/**/index.html'
+      - 'scripts/generate-sitemap.mjs'
+      - '.github/workflows/update-sitemap.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sitemap-main
+  cancel-in-progress: false
+
+jobs:
+  sitemap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Regenerate sitemap and publish changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git checkout -B main origin/main
+            node scripts/generate-sitemap.mjs
+            if git diff --quiet -- sitemap.xml; then
+              echo "Sitemap is up to date."
+              exit 0
+            fi
+            git add -- sitemap.xml
+            git commit -m "Refresh sitemap from chapter records"
+            if git push origin HEAD:main; then
+              # GITHUB_TOKEN pushes do not trigger a branch-based Pages build.
+              gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent
+              exit 0
+            fi
+          done
+          echo "Could not push sitemap because main changed concurrently."
+          exit 1
