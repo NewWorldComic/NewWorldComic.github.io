@@ -10,12 +10,12 @@
     var isChapter = /\/chapter\.html$/i.test(location.pathname);
     var title = String(document.title || '').trim();
 
-    if (isChapter && (!title || /^Manga Chapter Raw \| (?:JPMangaatlas|NewWorldComic)$/i.test(title) || /^Chapter \| (?:JPMangaatlas|NewWorldComic)$/i.test(title))) {
+    if (isChapter && (!title || /^Manga Chapter Raw \| (?:JPMangaatlas|NewWorldComicRaw)$/i.test(title) || /^Chapter \| (?:JPMangaatlas|NewWorldComicRaw)$/i.test(title))) {
       return;
     }
 
     var params = {
-      page_title: title || 'NewWorldComic',
+      page_title: title || 'NewWorldComicRaw',
       page_location: location.href
     };
 
