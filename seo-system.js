@@ -45,6 +45,7 @@
       const series=String(c.mangaTitle||c.manga||c.series||c.mangaId||'Manga').trim();
       const number=c.number!=null?String(c.number):'';
       const special={
+        "one-piece-raw-1203":{"title":"ワンピース raw 第1203話 (ONE PIECE) | NewWorldComicRaw","headline":"ワンピース raw 第1203話 (ONE PIECE)","desc":"ワンピース（ONE PIECE）raw 第1203話の日本語版。NewWorldComicRawで掲載画像と作品情報を確認できます。","date":"2026-12-24","image":"https://raw.githubusercontent.com/NewWorldComicRaw/NewWorldComicRaw.github.io/main/chapter-images/one-piece/chapter-one-piece-raw-1203/.upload-1798134651635/0001-_877_2026_6_1_39_.jpg"},
         "red-blue-raw-219":{"title":"レッドブルー raw 第219話 (Red Blue) | NewWorldComicRaw","headline":"レッドブルー raw 第219話 (Red Blue)","desc":"レッドブルー（Red Blue）raw 第219話の日本語版を全18ページ掲載。NewWorldComicRawで第219話をチェック。","date":"2026-12-23","image":"https://raw.githubusercontent.com/NewWorldComicRaw/NewWorldComicRaw.github.io/main/chapter-images/red-blue/chapter-red-blue-raw-219/.upload-1798001175803/0001-12-02-39-33437877584741755.webp"},
         "wind-breaker-raw-240":{"title":"ウィンドブレイカ raw 第240話 (Wind Breaker) | NewWorldComicRaw","headline":"ウィンドブレイカ raw 第240話 (Wind Breaker)","desc":"ウィンドブレイカ（Wind Breaker）raw 第240話の日本語版を全24ページ掲載。NewWorldComicRawで第240話をチェック。","date":"2026-12-23","image":"https://raw.githubusercontent.com/NewWorldComicRaw/NewWorldComicRaw.github.io/main/chapter-images/wind-breaker/chapter-wind-breaker-raw-240/.upload-1798001455605/0001-1.png"},
         'one-piece-raw-1202-eng':{
