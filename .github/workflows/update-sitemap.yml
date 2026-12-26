@@ -7,6 +7,7 @@ on:
       - 'data/manual-chapters.json'
       - 'chapter/**/index.html'
       - 'scripts/generate-sitemap.mjs'
+      - 'scripts/generate-discovery.mjs'
       - '.github/workflows/update-sitemap.yml'
   workflow_dispatch:
 
@@ -39,12 +40,13 @@ jobs:
             git fetch origin main
             git checkout -B main origin/main
             node scripts/generate-sitemap.mjs
-            if git diff --quiet -- sitemap.xml; then
-              echo "Sitemap is up to date."
+            node scripts/generate-discovery.mjs
+            if git diff --quiet -- sitemap.xml index.html latest-chapters.html; then
+              echo "Sitemap and discovery links are up to date."
               exit 0
             fi
-            git add -- sitemap.xml
-            git commit -m "Refresh sitemap from chapter records"
+            git add -- sitemap.xml index.html latest-chapters.html
+            git commit -m "Refresh sitemap and discovery links from chapter records"
             if git push origin HEAD:main; then
               # GITHUB_TOKEN pushes do not trigger a branch-based Pages build.
               gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds" --silent
