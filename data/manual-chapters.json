@@ -1522,6 +1522,39 @@
       ],
       "createdAt": "2026-12-25T07:45:20.610Z",
       "updatedAt": "2026-12-26T05:26:02.600Z"
+    },
+    {
+      "id": "manual-kagurabacjp-raw-144",
+      "mangaId": "kagurabacjp",
+      "number": 144,
+      "title": "カグラバチ raw ( Kagurabachi raw ) 第144話 | JAP",
+      "slug": "Kagurabacjp-raw-144",
+      "country": "JP",
+      "pages": [],
+      "createdAt": "2026-12-26T05:30:29.281Z",
+      "updatedAt": "2026-12-26T05:30:29.281Z"
+    },
+    {
+      "id": "manual-blue-lock-raw-373",
+      "mangaId": "blue-lock",
+      "number": 373,
+      "title": "ブルーロック raw ( Blue Lock raw ) 第373話 | JAP",
+      "slug": "blue-lock-raw-373",
+      "country": "JP",
+      "pages": [],
+      "createdAt": "2026-12-26T05:30:29.281Z",
+      "updatedAt": "2026-12-26T05:30:29.281Z"
+    },
+    {
+      "id": "manual-four-knights-of-the-apocalypse-raw-266",
+      "mangaId": "four-knights-of-the-apocalypse",
+      "number": 266,
+      "title": "黙示録の四騎士 raw ( Four Knights of the Apocalypse raw ) 第266話 | JAP",
+      "slug": "four-knights-of-the-apocalypse-raw-266",
+      "country": "JP",
+      "pages": [],
+      "createdAt": "2026-12-26T05:30:29.281Z",
+      "updatedAt": "2026-12-26T05:30:29.281Z"
     }
   ]
 }
